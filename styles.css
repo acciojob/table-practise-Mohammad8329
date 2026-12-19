@@ -1,11 +1,10 @@
 /*  your css code here. If applicable */
 table{
 	background-color:yellow;
-	border:1px solid;
 }
 td{
 	font-weight: bold;
 }
-td, th, tr{
-	border: 1px solid;
+td, th, tr, table{
+	border:1px solid black;
 }
